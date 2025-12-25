@@ -1,50 +1,66 @@
-# Welcome to your Expo app 👋
+# Multistore App 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A robust, feature-rich multi-vendor e-commerce mobile application built with React Native and Expo. Seamlessly browse stores, discover products, manage your cart, and make secure payments.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Quick Start
 
+1. **Install dependencies:**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. **Start the application:**
    ```bash
-    npx expo start
+   npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. **Open on your device:**
+   Scan the QR code with the **Expo Go** app (Android/iOS) or press `a` for Android, `i` for iOS, or `w` for Web.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📚 Documentation
 
-## Get a fresh project
+Explore our detailed documentation to understand the app's structure and features:
 
-When you're ready, run:
+- **[Getting Started](docs/getting-started.md)**: Setup instructions and prerequisites.
+- **[Tech Stack](docs/tech-stack.md)**: Overview of the technologies used.
+- **[Architecture](docs/architecture.md)**: Project structure and design patterns.
+- **[Features](docs/features.md)**: Detailed list of app functionalities.
+- **[API Integration](docs/api-integration.md)**: How we handle data fetching and services.
 
-```bash
-npm run reset-project
-```
+---
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## ✨ Key Features
 
-## Learn more
+- 🛍️ **Multi-Vendor Support**: Browse and shop from multiple stores.
+- 🔐 **Secure Auth**: Seamless login and signup experience.
+- 🛒 **Smart Cart**: Persisted shopping cart and wishlist management.
+- 💳 **Secure Payments**: Integrated Paystack payment gateway.
+- 📱 **Premium UI**: Smooth animations and responsive design with NativeWind.
+- ⚡ **Optimized Performance**: Fast data fetching with React Query.
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🛠️ Tech Stack Highlights
 
-## Join the community
+- **Framework**: [Expo](https://expo.dev/) & [React Native](https://reactnative.dev/)
+- **Routing**: [Expo Router](https://docs.expo.dev/router/introduction/)
+- **Styling**: [NativeWind](https://www.nativewind.dev/)
+- **State Management**: [Zustand](https://github.com/pmndrs/zustand)
+- **Data Fetching**: [TanStack Query](https://tanstack.com/query/latest)
+- **Forms**: [React Hook Form](https://react-hook-form.com/) & [Zod](https://zod.dev/)
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🤝 Community & Support
+
+- [Expo Documentation](https://docs.expo.dev/)
+- [GitHub Repository](https://github.com/expo/expo)
+- [Discord Community](https://chat.expo.dev)
+
+---
+
+Built with ❤️ using Expo.
